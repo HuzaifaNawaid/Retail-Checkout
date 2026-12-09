@@ -5,4 +5,4 @@ Bills are saved in bills.json. Bulk discount is 10% for at least five total unit
 
 ## Refactoring
 Before: if both conditions apply, use 15%; elif bulk, use 10%; elif member, use 5%; else use 0%.
-After: start at zero and independently add 10% for bulk and 5% for membership. This avoids repeated conditions while preserving the discount rule.
+After: start at zero and independently add 10% for bulk and 5% for membership. This avoids repeated conditions while preserving the discount
